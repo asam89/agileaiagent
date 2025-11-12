@@ -1,0 +1,10 @@
+{
+  "iteration_length_days": 14,
+  "timezone": "America/Toronto",
+  "default_team": "Team A",
+  "area_path": "Agile/Product",
+  "teams": [
+    "Team A",
+    "Team B"
+  ]
+}
